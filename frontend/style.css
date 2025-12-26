@@ -1,0 +1,80 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(#90caf9, #ffffff);
+}
+
+.app {
+  min-height: 100vh;
+  padding: 30px;
+  text-align: center;
+}
+
+.logo {
+  font-size: 46px;
+  color: #0d47a1;
+}
+
+.city {
+  font-size: 32px;
+  margin-top: 20px;
+}
+
+.search input {
+  padding: 14px;
+  width: 260px;
+  border-radius: 20px;
+}
+
+button {
+  padding: 14px 22px;
+  border-radius: 20px;
+  background: #1e88e5;
+  color: white;
+  border: none;
+}
+
+.cards {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  flex-wrap: wrap;
+  margin-top: 25px;
+}
+
+.card {
+  background: white;
+  padding: 18px;
+  width: 160px;
+  border-radius: 16px;
+}
+
+.tomorrow {
+  margin-top: 20px;
+  font-size: 18px;
+}
+
+.chart-box {
+  width: 70%;
+  max-width: 700px;
+  margin: 30px auto;
+  height: 300px;
+}
+
+.forecast {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.day {
+  background: #eef6ff;
+  padding: 12px;
+  border-radius: 12px;
+  width: 120px;
+}
+
+.hidden {
+  display: none;
+}

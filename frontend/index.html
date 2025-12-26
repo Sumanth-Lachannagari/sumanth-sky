@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Sumanth Sky</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+<div class="app">
+  <h1 class="logo">☁️ Sumanth Sky</h1>
+
+  <div class="search">
+    <input id="cityInput" placeholder="Enter any city in the world">
+    <button onclick="loadWeather()">Search</button>
+  </div>
+
+  <div id="loading" class="hidden">⏳ Fetching weather…</div>
+
+  <h2 id="cityName" class="city hidden"></h2>
+
+  <!-- TODAY -->
+  <div id="today" class="cards hidden">
+    <div class="card">🌡️ Temp<br><b id="temp"></b> °C</div>
+    <div class="card">💨 Wind<br><b id="wind"></b> km/h</div>
+    <div class="card">🌧️ Rain<br><b id="rain"></b> mm</div>
+    <div class="card">🌅 Sunrise<br><b id="sunrise"></b></div>
+    <div class="card">🌇 Sunset<br><b id="sunset"></b></div>
+  </div>
+
+  <!-- TOMORROW -->
+  <div id="tomorrow" class="tomorrow hidden"></div>
+
+  <!-- CHART -->
+  <div class="chart-box hidden">
+    <h3>Next 24 Hours</h3>
+    <canvas id="chart"></canvas>
+  </div>
+
+  <!-- 7 DAYS -->
+  <div id="forecast" class="forecast hidden"></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
